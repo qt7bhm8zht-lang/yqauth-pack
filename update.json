@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "3.0",
-  "url": "https://aka.doubaocdn.com/s/W1ZaXLelWx",
-  "note": "京东秒送登录成功后自动完成抓取、写入与授权激活"
+  "versionCode": 31,
+  "versionName": "3.1",
+  "url": "https://aka.doubaocdn.com/s/VzW5VPVIQK",
+  "note": "已授权过的店铺再次登录时也走完整的新店授权与同步，不再跳过"
 }
