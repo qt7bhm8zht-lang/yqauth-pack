@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.4",
-  "url": "https://aka.doubaocdn.com/s/BHquHMyZ4Z",
-  "note": "识别验证码/滑块，等你验证完成后再自动同步"
+  "versionCode": 35,
+  "versionName": "3.5",
+  "url": "https://aka.doubaocdn.com/s/MDTFjBswPc",
+  "note": "修复检测不到新版本（换可用镜像、过滤 CDN 旧清单、手动检查不再读缓存）"
 }
