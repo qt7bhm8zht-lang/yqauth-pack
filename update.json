@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2",
-  "url": "https://aka.doubaocdn.com/s/LOTXnTc0fr",
-  "note": "顶部精简更新入口、修正版本号、新增逐接口深查"
+  "versionCode": 23,
+  "versionName": "2.3",
+  "url": "https://aka.doubaocdn.com/s/EmKUkC02lV",
+  "note": "搜索改走能命中数据的接口，可直接查到店铺授权状态"
 }
