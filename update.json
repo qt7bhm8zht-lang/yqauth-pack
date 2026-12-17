@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "3.2",
-  "url": "https://aka.doubaocdn.com/s/oOEzKFeGVb",
-  "note": "检查更新改为多镜像并发，等待时间从最坏几十秒降到 4 秒内"
+  "versionCode": 33,
+  "versionName": "3.3",
+  "url": "https://aka.doubaocdn.com/s/pn9eYDPaxi",
+  "note": "修复未登录就自动同步，改为登录成功后才开始"
 }
