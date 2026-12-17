@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9",
-  "url": "https://aka.doubaocdn.com/s/1oOEGSIVNm",
-  "note": "搜索结果增加最近授权时间显示"
+  "versionCode": 30,
+  "versionName": "3.0",
+  "url": "https://aka.doubaocdn.com/s/W1ZaXLelWx",
+  "note": "京东秒送登录成功后自动完成抓取、写入与授权激活"
 }
