@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4",
-  "url": "https://aka.doubaocdn.com/s/r3AFIpeU42",
-  "note": "修复更新检测的缓存问题"
+  "versionCode": 25,
+  "versionName": "2.5",
+  "url": "https://aka.doubaocdn.com/s/Pcc3CGUWDI",
+  "note": "适配不同屏幕尺寸；修复免登录，重启无需重新登录"
 }
