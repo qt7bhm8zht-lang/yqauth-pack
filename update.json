@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.3",
-  "url": "https://aka.doubaocdn.com/s/EmKUkC02lV",
-  "note": "搜索改走能命中数据的接口，可直接查到店铺授权状态"
+  "versionCode": 24,
+  "versionName": "2.4",
+  "url": "https://aka.doubaocdn.com/s/r3AFIpeU42",
+  "note": "修复更新检测的缓存问题"
 }
